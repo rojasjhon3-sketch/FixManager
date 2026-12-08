@@ -1,0 +1,2 @@
+@model Equipo
+<div class="form-grid"><label>Cliente<select asp-for="ClienteId" asp-items="ViewBag.ClienteId"><option value="">Selecciona un cliente</option></select><span asp-validation-for="ClienteId"></span></label><label>Tipo<input asp-for="Tipo" placeholder="Laptop, desktop, impresora..."/></label><label>Marca<input asp-for="Marca"/></label><label>Modelo<input asp-for="Modelo"/></label><label>Número de serie<input asp-for="NumeroSerie"/></label><label class="full">Observaciones<textarea asp-for="Observaciones"></textarea></label></div>

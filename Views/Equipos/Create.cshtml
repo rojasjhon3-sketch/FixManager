@@ -1,0 +1,3 @@
+@model Equipo
+@{ViewData["Title"]="Nuevo equipo";}
+<div class="page-heading"><div><h1>Registrar equipo</h1><p>Asocia el dispositivo con un cliente.</p></div><a class="btn secondary" asp-action="Index">Volver</a></div><div class="form-card"><form asp-action="Create" method="post"><partial name="_Form" model="Model"/><button class="btn primary">Guardar equipo</button></form></div>

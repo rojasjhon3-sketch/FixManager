@@ -1,0 +1,3 @@
+@model Tecnico
+@{ViewData["Title"]="Nuevo técnico";}
+<div class="page-heading"><div><h1>Registrar técnico</h1><p>Información del técnico.</p></div><a class="btn secondary" asp-action="Index">Volver</a></div><div class="form-card"><form asp-action="Create" method="post"><partial name="_Form" model="Model"/><button class="btn primary">Guardar técnico</button></form></div>
