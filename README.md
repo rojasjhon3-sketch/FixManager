@@ -1,64 +1,96 @@
-# Pruebas automatizadas – FixManager
 
-## 1. Descripción
+# FixManager – Sistema de Gestión de Servicios Técnicos
 
-Este proyecto contiene las pruebas automatizadas del sistema FixManager, desarrollado con C# y ASP.NET Core MVC.
+## 1. Descripción del proyecto
 
-El objetivo es verificar el comportamiento de los modelos, las validaciones de las órdenes de servicio y la navegación de la aplicación mediante pruebas automatizadas.
+FixManager es un sistema web desarrollado para gestionar los procesos de un negocio de servicios técnicos. Permite administrar clientes, equipos, técnicos, servicios y órdenes de servicio, facilitando el seguimiento de los equipos desde su recepción hasta su entrega.
 
-## 2. Herramientas utilizadas
+El sistema busca organizar las operaciones del establecimiento, centralizar la información y mejorar el control de los trabajos técnicos.
 
-- **xUnit:** framework utilizado para organizar y ejecutar las pruebas automatizadas.
-- **Selenium WebDriver:** herramienta utilizada para automatizar la interacción con el navegador.
-- **C#:** lenguaje de programación utilizado para implementar las pruebas.
-- **.NET 10:** plataforma de desarrollo y ejecución.
-- **Chrome:** navegador utilizado para la prueba de navegación automatizada.
+## 2. Tecnologías utilizadas
 
-## 3. Organización de las pruebas
+- **Lenguaje:** C#.
+- **Framework:** ASP.NET Core MVC.
+- **Plataforma:** .NET 10.
+- **Base de datos:** SQL Server.
+- **ORM:** Entity Framework Core.
+- **Interfaz:** HTML, CSS, Bootstrap y Razor.
+- **Pruebas automatizadas:** xUnit y Selenium WebDriver.
+- **Control de versiones:** Git y GitHub.
 
-| Archivo | Descripción |
-|---|---|
-| ModelValidationTests.cs | Pruebas relacionadas con la validación de modelos. |
-| OrdenValidationTests.cs | Pruebas relacionadas con las validaciones de las órdenes de servicio. |
-| BrowserNavigationTests.cs | Prueba automatizada de navegación mediante Selenium WebDriver. |
+## 3. Funcionalidades principales
 
-## 4. Ejecución de las pruebas
+- Autenticación y gestión de usuarios.
+- Administración de clientes.
+- Registro y administración de equipos.
+- Gestión de técnicos.
+- Catálogo de servicios técnicos.
+- Creación y administración de órdenes de servicio.
+- Asignación de técnicos.
+- Registro de diagnósticos.
+- Seguimiento de estados de las órdenes.
+- Historial de órdenes de servicio.
+- Dashboard del sistema.
 
-Para ejecutar las pruebas, se utiliza el siguiente comando desde la raíz del repositorio:
+## 4. Roles de usuario
 
-```bash
-dotnet test tests/FixManager.Tests/FixManager.Tests.csproj
+El sistema contempla tres roles:
+
+- **Administrador:** administración general del sistema.
+- **Recepcionista:** gestión de clientes y recepción de equipos y órdenes según los permisos establecidos.
+- **Técnico:** consulta y actualización de órdenes según sus permisos.
+
+## 5. Estructura del proyecto
+
+```text
+FixManager/
+├── Controllers/
+├── Data/
+├── Models/
+├── Views/
+├── wwwroot/
+├── tests/
+│   └── FixManager.Tests/
+│       ├── TestResults/
+│       ├── ModelValidationTests.cs
+│       ├── OrdenValidationTests.cs
+│       ├── BrowserNavigationTests.cs
+│       ├── FixManager.Tests.csproj
+│       └── README.md
+├── FixManager.csproj
+├── Program.cs
+└── README.md
 ```
 
-La prueba de navegación con Selenium requiere que la aplicación FixManager esté disponible en `http://localhost:5000`.
+## 6. Pruebas automatizadas
 
-También se necesita tener disponible el navegador Chrome y su configuración compatible con Selenium.
+El proyecto incluye pruebas automatizadas implementadas con xUnit y Selenium WebDriver.
 
-## 5. Resultados de ejecución
-
-**Última ejecución confirmada: 9 de diciembre de 2026.**
-
-| Indicador | Resultado |
+| Archivo | Casos |
 |---|---:|
-| Total de pruebas | 20 |
-| Pruebas aprobadas | 20 |
-| Pruebas fallidas | 0 |
-| Pruebas omitidas | 0 |
-| Porcentaje de aprobación | 100 % |
-| Duración | 6.9 segundos |
+| ModelValidationTests.cs | 9 |
+| OrdenValidationTests.cs | 10 |
+| BrowserNavigationTests.cs | 1 |
+| **Total** | **20** |
 
-**Resultado:** todas las pruebas automatizadas finalizaron correctamente.
+### Última ejecución confirmada
 
-## 6. Archivo de resultados
+- Fecha: 9 de diciembre de 2026.
+- Total de pruebas: 20.
+- Aprobadas: 20.
+- Fallidas: 0.
+- Omitidas: 0.
+- Duración: 7.1 segundos.
+- Porcentaje de aprobación: 100 %.
 
-La ejecución genera un archivo de resultados en formato TRX:
+Para consultar la organización, los casos y el procedimiento de ejecución, visita la [documentación de pruebas automatizadas](tests/FixManager.Tests/README.md).
 
-`tests/FixManager.Tests/TestResults/resultado-pruebas.trx`
+## 7. Repositorio
 
-Este archivo contiene el registro de la ejecución y permite consultar los resultados obtenidos.
+GitHub: https://github.com/rojasjhon3-sketch/FixManager
 
-## 7. Conclusión
+## 8. Estado del proyecto
 
-La ejecución de las pruebas automatizadas permitió comprobar satisfactoriamente los casos implementados para la validación de modelos, las órdenes de servicio y la navegación de la aplicación.
+FixManager cuenta con módulos de gestión de servicios técnicos y un conjunto de pruebas automatizadas para validar modelos, órdenes de servicio, historial y navegación.
 
-Se obtuvo un resultado de 20 pruebas aprobadas, sin fallos ni pruebas omitidas, correspondiente a la última ejecución confirmada del proyecto.
+Los resultados de pruebas indicados corresponden a la ejecución confirmada del 9 de diciembre de 2026.
